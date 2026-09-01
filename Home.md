@@ -31,3 +31,4 @@ A. Front End
 4. Password-strength checker.
 5. Phishing-awareness questions.
 6. Simple and accessible visual design.
+
